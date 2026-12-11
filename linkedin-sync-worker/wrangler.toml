@@ -1,0 +1,15 @@
+name = "linkedin-portfolio-sync"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+[triggers]
+crons = ["*/30 * * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "linkedin-portfolio"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+[vars]
+FRONTEND_ORIGIN = "https://lewismutwiri.com"
+LINKEDIN_REDIRECT_URI = "https://REPLACE_WITH_WORKER_HOST/auth/callback"
+LINKEDIN_VERSION = "202610"
+LINKEDIN_MEMBER_URN = "urn:li:person:REPLACE_WITH_MEMBER_ID"
