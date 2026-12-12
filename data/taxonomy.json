@@ -23,6 +23,10 @@
     {
       "value": "automation",
       "label": "Automation"
+    },
+    {
+      "value": "thermal",
+      "label": "Thermal"
     }
   ],
   "skills": [
