@@ -1142,5 +1142,73 @@
     ],
     "downloads": [],
     "skills": []
+  },
+  {
+    "id": "2d-transient-heat-conduction-python-numerical-simulation",
+    "title": "2D Transient Heat Conduction – Python Numerical Simulation",
+    "category": "cfd",
+    "subcategory": "Computational Heat Transfer",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Simulation",
+    "date": "2026-12-12",
+    "featured": true,
+    "published": true,
+    "thumbnail": "",
+    "summary": "Development of a 2D transient heat conduction model using Python, finite difference methods and the FTCS scheme, with numerical stability analysis and temperature-field visualization.",
+    "tags": [
+      "Heat Transfer",
+      "Transient Heat Conduction",
+      "Fourier's Law",
+      "Finite Difference Method",
+      "FTCS",
+      "Numerical Analysis",
+      "Python",
+      "Thermal Modelling",
+      "Scientific Computing",
+      "Heat Diffusion"
+    ],
+    "software": [
+      "Python",
+      "NumPy",
+      "Matplotlib",
+      "VS Code"
+    ],
+    "process": [
+      "Governing Equation Derivation",
+      "Spatial Discretization",
+      "Temporal Discretization",
+      "FTCS Implementation",
+      "Stability Analysis",
+      "Numerical Computation",
+      "Temperature Visualization"
+    ],
+    "problem": "Heat conduction is a fundamental mode of heat transfer in engineering systems. This project revisits transient heat transfer by developing a two-dimensional numerical model to investigate how temperature changes across a solid medium with time.\n\nThe model was implemented in Python using the finite difference method, providing a computational approach to solving the transient heat conduction equation.",
+    "objective": "- Derive the 2D transient heat conduction equation from Fourier's law.\n- Discretize the governing equation using finite differences.\n- Implement the Forward Time Central Space (FTCS) scheme.\n- Apply the numerical stability criterion to determine the allowable time step.\n- Visualize temperature distribution and heat propagation over time.",
+    "mathModel": "The governing two-dimensional transient heat conduction equation is:\n∂T / ∂t = α (∂²T / ∂x² + ∂²T / ∂y²)\nWhere:\nα = k / (ρ cₚ)\nThe numerical discretization using FTCS is:\nTᵢ,ⱼⁿ⁺¹ = Tᵢ,ⱼⁿ + α Δt [ (Tᵢ₊₁,ⱼⁿ - 2Tᵢ,ⱼⁿ + Tᵢ₋₁,ⱼⁿ) / Δx² + (Tᵢ,ⱼ₊₁ⁿ - 2Tᵢ,ⱼⁿ + Tᵢ,ⱼ₋₁ⁿ) / Δy² ]\nNumerical stability criterion\nFor the explicit FTCS scheme, the stability condition is:\nΔt ≤ 1 / [ 2α ( 1/Δx² + 1/Δy² ) ]\nThis condition determines the maximum allowable time step for numerical stability.",
+    "simulation": "- Numerical method: Finite Difference Method (FDM).\n- Discretization scheme: Forward Time Central Space (FTCS).\n- Programming language: Python.\n- Numerical computation: NumPy.\n- Visualization: Matplotlib.\n- Output: Two-dimensional temperature distribution and transient heat propagation animation.",
+    "controlSystem": "",
+    "results": "The numerical model generated temperature distributions across the two-dimensional computational domain at successive time steps. Matplotlib was used to visualize the evolving temperature field and animate heat propagation.",
+    "analysis": "The exercise demonstrated the relationship between spatial discretization, temporal discretization and numerical stability.\n\nIt also highlighted the importance of selecting an appropriate time step when implementing explicit numerical schemes for transient heat transfer problems",
+    "conclusion": "This project reinforced the connection between Fourier's law, the heat diffusion equation and numerical analysis.\n\nImplementing the FTCS scheme provided practical experience in converting a governing partial differential equation into a computational model.\n\nIt also strengthened my understanding of numerical stability, finite difference discretization and scientific visualization using Python.",
+    "requirements": "Two-dimensional computational domain, defined initial and boundary conditions, thermal diffusivity, spatial grid resolution and explicit numerical stability criterion",
+    "approach": "Started from Fourier's law, derived the transient 2D heat conduction equation and implemented its finite difference approximation using the FTCS scheme. Used NumPy for numerical computation and Matplotlib for temperature-field visualization and animation. Applied the explicit stability criterion to determine the allowable time step.",
+    "gallery": [],
+    "galleryCaptions": {},
+    "videos": [
+      {
+        "url": "assets/projects/cfd/2d-transient-heat-conduction-python-numerical-simulation/videos/2026-12-03-21-42-37.mp4",
+        "title": "2026 12 03 21 42 37",
+        "caption": "2D Transient Heat Conduction Simulation | Python, NumPy & FTCS",
+        "poster": "assets/projects/cfd/2d-transient-heat-conduction-python-numerical-simulation/videos/2026-12-03-21-42-37-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dzDZ6uRZ"
+      }
+    ],
+    "downloads": [],
+    "skills": []
   }
 ]
