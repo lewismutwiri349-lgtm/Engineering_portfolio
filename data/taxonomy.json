@@ -19,6 +19,10 @@
     {
       "value": "solidworks-modelling",
       "label": "SolidWorks Modelling"
+    },
+    {
+      "value": "automation",
+      "label": "Automation"
     }
   ],
   "skills": [
