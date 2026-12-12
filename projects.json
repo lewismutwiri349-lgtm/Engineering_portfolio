@@ -1073,5 +1073,74 @@
     ],
     "downloads": [],
     "skills": []
+  },
+  {
+    "id": "parametric-spring-coil-design-python-driven-cad-automation",
+    "title": "Parametric Spring Coil Design – Python-Driven CAD Automation",
+    "category": "automation",
+    "subcategory": "SolidWorks Modelling",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-12",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp",
+    "summary": "Python-driven CAD automation demonstrating real-time modification of a spring coil model by changing its dimensions through a single input parameter.",
+    "tags": [
+      "CAD Automation",
+      "Python",
+      "SolidWorks API",
+      "Parametric Modelling",
+      "Spring Design",
+      "Mechanical Design",
+      "Engineering Automation",
+      "Computational Design"
+    ],
+    "software": [
+      "Python",
+      "SolidWorks",
+      "pywin32",
+      "COM Automation"
+    ],
+    "process": [
+      "Parametric Modelling",
+      "SolidWorks API Connection",
+      "Python Scripting",
+      "Dimension Modification",
+      "Model Rebuild",
+      "Automated Verification"
+    ],
+    "problem": "Traditional CAD modelling often requires manually editing multiple dimensions and features when modifying a design. This project explores how Python can automate the modification of a parametric spring coil model in SolidWorks, reducing repetitive manual operations.",
+    "objective": "- Automate modification of a spring coil using Python.\n- Control model dimensions through a single input value.\n- Establish communication between Python and SolidWorks.\n- Demonstrate parametric design and automated model updates.",
+    "mathModel": "The spring geometry is defined by parametric dimensions, including coil diameter, pitch, wire diameter and number of turns.\n\nThe helical path can be represented mathematically as:x(t) = R cos(t)\ny(t) = R sin(t)\nz(t) = (p / 2\\pi) t\n- (R) = coil radius\n- p = pitch\n- t = angular parameter\n",
+    "simulation": "Python was used to communicate with SolidWorks and modify model parameters programmatically. A single input value was used to initiate the model update, demonstrating automated parametric modification.",
+    "controlSystem": "",
+    "results": "The spring coil dimensions were successfully modified through Python without manually editing each individual dimension in the SolidWorks interface.",
+    "analysis": "The exercise demonstrates how parametric CAD and programming can work together to improve design efficiency. Instead of repeatedly modifying dimensions manually, a script can control the model through defined parameters.",
+    "conclusion": "CAD automation is more than simply creating geometry using code. It is about building workflows where engineering models respond to programmed inputs.\n\nThis experiment demonstrates the potential of Python-driven CAD automation in repetitive design tasks, parametric modelling and future engineering optimisation workflows.",
+    "requirements": "SolidWorks environment, Python installation, pywin32 library, parametric model with accessible dimensions and features",
+    "approach": "Developed a parametric spring coil in SolidWorks and established communication with the CAD environment using Python. Programmed dimensional updates through a single input parameter, allowing the model to rebuild automatically",
+    "gallery": [
+      "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp"
+    ],
+    "galleryCaptions": {
+      "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp": "Screenshot of the spring coil model in SolidWorks"
+    },
+    "videos": [
+      {
+        "url": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/videos/2026-12-07-23-56-17.mp4",
+        "title": "2026 12 07 23 56 17",
+        "caption": "One Input. Entire Spring Model Updated | Python × SolidWorks",
+        "poster": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/videos/2026-12-07-23-56-17-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dYmKCrae"
+      }
+    ],
+    "downloads": [],
+    "skills": []
   }
 ]
