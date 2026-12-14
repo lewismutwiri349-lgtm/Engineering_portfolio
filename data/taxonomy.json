@@ -45,6 +45,10 @@
     {
       "value": "control-engineering",
       "label": "Control Systems"
+    },
+    {
+      "value": "solidworks-modelling",
+      "label": "SolidWorks Modelling"
     }
   ]
 }
