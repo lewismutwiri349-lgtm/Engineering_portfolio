@@ -1,0 +1,68 @@
+{
+  "id": "whitworth-quick-return-mechanism-3d-modelling-and-assembly",
+  "title": "Whitworth Quick-Return Mechanism – 3D Modelling and Assembly",
+  "category": "solidworks-modelling",
+  "subcategory": " Mechanisms",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "In Progress",
+  "date": "",
+  "featured": true,
+  "published": true,
+  "thumbnail": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/3.webp",
+  "summary": "3D modelling and assembly of a Whitworth quick-return mechanism in SolidWorks, with planned kinematic analysis of its velocity and acceleration characteristics.",
+  "tags": [
+    "Whitworth Mechanism",
+    "Quick Return",
+    "Crank and Slotted Lever",
+    "Machine Design",
+    "Mechanical Linkages",
+    "3D CAD",
+    "Mechanical Assembly",
+    "Kinematic Analysis",
+    "Velocity Analysis",
+    "Acceleration Analysis"
+  ],
+  "software": [
+    "SolidWorks 2026"
+  ],
+  "process": [
+    "Component Modelling",
+    "Assembly Design",
+    "Mechanical Linkage Development",
+    "Motion Study",
+    "Velocity Analysis",
+    "Acceleration Analysis"
+  ],
+  "problem": "The Whitworth quick-return mechanism is a mechanical linkage commonly used in shaping machines to convert rotary motion into reciprocating motion. Its defining characteristic is the unequal time taken by the forward and return strokes.\n\nThis project involves developing a complete 3D CAD model from individual mechanical components and assembling them to represent the working mechanism.",
+  "objective": "Develop individual 3D models of the mechanism components.\n\nAssemble the components into a complete mechanical system.\n\nUnderstand the geometric arrangement and motion transmission.\n\nExtend the project into velocity and acceleration analysis",
+  "mathModel": "The mechanism operates through the conversion of rotary input motion into reciprocating output motion.\n\nThe planned kinematic analysis will investigate:\n\nAngular displacement and velocity of the driving crank.\n\nPosition and displacement of the sliding block.\n\nVelocity relationships between the crank, slotted lever and ram.\n\nLinear acceleration of the reciprocating output.",
+  "simulation": "Software: SolidWorks\n\nMethodology:\n\nIndividual component modelling.\n\nAssembly creation and component positioning.\n\nMechanical linkage arrangement.\n\nPlanned motion study and kinematic analysis.",
+  "controlSystem": "",
+  "results": "Individual components have been modelled and assembled into a complete Whitworth quick-return mechanism.\n\nVelocity and acceleration analysis will be undertaken as the next phase of the project.",
+  "analysis": "The project demonstrates the relationship between mechanical geometry, motion transmission and the conversion of rotary motion into reciprocating motion.\n\nThe quick-return characteristic is achieved through the geometry of the crank-and-slotted-lever arrangement, resulting in different durations for the working and return strokes.",
+  "conclusion": "The project provides practical experience in mechanical component modelling, assembly design and mechanism development.\n\nThe next phase will focus on quantifying the mechanism's kinematic behaviour through velocity and acceleration analysis.",
+  "requirements": "Accurate component geometry, appropriate mechanical joints and constraints, correct alignment of moving components, and realistic motion representation",
+  "approach": "The mechanism was developed by modelling its individual components in SolidWorks and subsequently assembling them into a complete mechanical system. The next stage involves studying its motion characteristics through kinematic analysis.",
+  "gallery": [
+    "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/3.webp"
+  ],
+  "galleryCaptions": {},
+  "videos": [
+    {
+      "url": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/videos/crank.mp4",
+      "title": "Whitworth Mechanism",
+      "caption": "Mechanism motion animation",
+      "poster": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/videos/crank-poster.webp"
+    }
+  ],
+  "links": [
+    {
+      "label": "LINKEDIN",
+      "url": "https://lnkd.in/p/deazFRXt"
+    }
+  ],
+  "downloads": [],
+  "skills": [
+    "solidworks-modelling"
+  ]
+}
