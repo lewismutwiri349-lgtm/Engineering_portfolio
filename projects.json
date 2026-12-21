@@ -1330,5 +1330,53 @@
     "skills": [
       "solidworks-modelling"
     ]
+  },
+  {
+    "id": "a-collection-of-my-models-from-solidworks",
+    "title": "A collection of my models from SolidWorks",
+    "category": "solidworks-modelling",
+    "subcategory": "",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-21",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/capture.webp",
+    "summary": "",
+    "tags": [],
+    "software": [
+      "SolidWorks"
+    ],
+    "process": [],
+    "problem": "",
+    "objective": "",
+    "mathModel": "",
+    "simulation": "",
+    "controlSystem": "",
+    "results": "",
+    "analysis": "",
+    "conclusion": "",
+    "requirements": "",
+    "approach": "",
+    "gallery": [
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/capture.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/mirror.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/my_study_table.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/rim.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/samsung.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/study-table.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dxV26JSa"
+      }
+    ],
+    "downloads": [],
+    "skills": [
+      "solidworks-modelling"
+    ]
   }
 ]
