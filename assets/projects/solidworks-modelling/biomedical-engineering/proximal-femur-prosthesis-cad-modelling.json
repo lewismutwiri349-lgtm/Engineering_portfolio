@@ -1,0 +1,67 @@
+{
+  "id": "proximal-femur-prosthesis-cad-modelling",
+  "title": "Proximal Femur Prosthesis – CAD Modelling",
+  "category": "solidworks-modelling",
+  "subcategory": "Biomedical Engineering",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "Completed",
+  "date": "2026-12-12",
+  "featured": true,
+  "published": true,
+  "thumbnail": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp",
+  "summary": "Manual SolidWorks modelling of a proximal femur prosthesis, with a comparative Python-based modelling attempt exploring CAD automation and computational geometry.",
+  "tags": [
+    "Proximal Femur",
+    "Biomedical Engineering",
+    "Prosthetics",
+    "CAD Modelling",
+    "Python",
+    "Computational Geometry",
+    "SolidWorks",
+    "Engineering Design"
+  ],
+  "software": [
+    "SolidWorks",
+    "Python",
+    "CAD Automation"
+  ],
+  "process": [
+    "Concept Development",
+    "Manual CAD Modelling",
+    "Python Geometry Generation",
+    "Model Comparison",
+    "Design Evaluation"
+  ],
+  "problem": "The proximal femur is an important anatomical structure involved in supporting body weight and transferring loads between the hip and lower limb. This project explores the CAD modelling of a proximal femur prosthetic concept using SolidWorks, with an additional attempt at generating the geometry programmatically using Python.",
+  "objective": "- Develop a three-dimensional proximal femur prosthetic concept.\n- Practise anatomical geometry representation using CAD tools.\n- Explore Python-based CAD modelling and automation.\n- Compare manually constructed geometry against programmatically generated geometry.",
+  "mathModel": "",
+  "simulation": "- Manual CAD modelling: SolidWorks.\n- Programmatic modelling attempt: Python.\n- Comparison of resulting geometries.",
+  "controlSystem": "",
+  "results": "The manual SolidWorks model produced the intended general geometry more successfully. The Python-generated model presented geometric inconsistencies, highlighting areas requiring improvement in the computational modelling approach.",
+  "analysis": "The exercise demonstrated the challenges of translating complex anatomical geometry into computationally generated CAD models. It also provided an opportunity to explore the differences between manual geometric construction and algorithm-driven modelling.",
+  "conclusion": "This was an initial modelling attempt rather than a finished biomedical engineering solution. Further iterations will focus on improving geometric accuracy, anatomical proportions, surface continuity and Python-based geometry generation.",
+  "requirements": "Geometric representation of the proximal femur, anatomical proportions, surface continuity and compatibility with CAD modelling workflows.",
+  "approach": "Constructed the initial geometry manually in SolidWorks, followed by an independent Python-based modelling attempt. Compared the resulting models to identify limitations in the computational geometry generation process.",
+  "gallery": [
+    "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp"
+  ],
+  "galleryCaptions": {
+    "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp": "Proximal Femur"
+  },
+  "videos": [
+    {
+      "url": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/videos/a.i-vs.mp4",
+      "title": "A.I VS",
+      "caption": "Python vs Manual CAD Modelling – Proximal Femur",
+      "poster": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/videos/a.i-vs-poster.webp"
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://lnkd.in/p/dkbHiYzM"
+    }
+  ],
+  "downloads": [],
+  "skills": []
+}

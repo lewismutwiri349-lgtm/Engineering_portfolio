@@ -1,0 +1,52 @@
+{
+  "id": "3d-modelling-of-my-laptop",
+  "title": "3D-Modelling Of My Laptop",
+  "category": "solidworks-modelling",
+  "subcategory": "",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "Completed",
+  "date": "2026-12-21",
+  "featured": true,
+  "published": true,
+  "thumbnail": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly.webp",
+  "summary": "",
+  "tags": [],
+  "software": [
+    "SolidWorks"
+  ],
+  "process": [],
+  "problem": "",
+  "objective": "",
+  "mathModel": "",
+  "simulation": "",
+  "controlSystem": "",
+  "results": "",
+  "analysis": "",
+  "conclusion": "",
+  "requirements": "",
+  "approach": "",
+  "gallery": [
+    "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly.webp",
+    "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly2.webp",
+    "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly3.webp"
+  ],
+  "galleryCaptions": {},
+  "videos": [
+    {
+      "url": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/videos/solidworks.mp4",
+      "title": "SolidWorks",
+      "caption": "",
+      "poster": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/videos/solidworks-poster.webp"
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://lnkd.in/p/dXJdPy23"
+    }
+  ],
+  "downloads": [],
+  "skills": [
+    "solidworks-modelling"
+  ]
+}

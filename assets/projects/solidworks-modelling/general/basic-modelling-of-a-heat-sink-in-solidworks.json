@@ -1,0 +1,39 @@
+{
+  "id": "basic-modelling-of-a-heat-sink-in-solidworks",
+  "title": "Basic Modelling Of a heat sink in SolidWorks",
+  "category": "solidworks-modelling",
+  "subcategory": "",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "Completed",
+  "date": "2026-12-22",
+  "featured": true,
+  "published": true,
+  "thumbnail": "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/heat_sink.webp",
+  "summary": "",
+  "tags": [],
+  "software": [
+    "SolidWorks"
+  ],
+  "process": [],
+  "problem": "",
+  "objective": "",
+  "mathModel": "",
+  "simulation": "",
+  "controlSystem": "",
+  "results": "",
+  "analysis": "",
+  "conclusion": "",
+  "requirements": "",
+  "approach": "",
+  "gallery": [
+    "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/fan.webp",
+    "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/heat_sink.webp"
+  ],
+  "galleryCaptions": {},
+  "videos": [],
+  "links": [],
+  "downloads": [],
+  "skills": [
+    "solidworks-modelling"
+  ]
+}

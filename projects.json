@@ -1006,5 +1006,416 @@
     "skills": [
       "control-engineering"
     ]
+  },
+  {
+    "id": "proximal-femur-prosthesis-cad-modelling",
+    "title": "Proximal Femur Prosthesis – CAD Modelling",
+    "category": "solidworks-modelling",
+    "subcategory": "Biomedical Engineering",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-12",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp",
+    "summary": "Manual SolidWorks modelling of a proximal femur prosthesis, with a comparative Python-based modelling attempt exploring CAD automation and computational geometry.",
+    "tags": [
+      "Proximal Femur",
+      "Biomedical Engineering",
+      "Prosthetics",
+      "CAD Modelling",
+      "Python",
+      "Computational Geometry",
+      "SolidWorks",
+      "Engineering Design"
+    ],
+    "software": [
+      "SolidWorks",
+      "Python",
+      "CAD Automation"
+    ],
+    "process": [
+      "Concept Development",
+      "Manual CAD Modelling",
+      "Python Geometry Generation",
+      "Model Comparison",
+      "Design Evaluation"
+    ],
+    "problem": "The proximal femur is an important anatomical structure involved in supporting body weight and transferring loads between the hip and lower limb. This project explores the CAD modelling of a proximal femur prosthetic concept using SolidWorks, with an additional attempt at generating the geometry programmatically using Python.",
+    "objective": "- Develop a three-dimensional proximal femur prosthetic concept.\n- Practise anatomical geometry representation using CAD tools.\n- Explore Python-based CAD modelling and automation.\n- Compare manually constructed geometry against programmatically generated geometry.",
+    "mathModel": "",
+    "simulation": "- Manual CAD modelling: SolidWorks.\n- Programmatic modelling attempt: Python.\n- Comparison of resulting geometries.",
+    "controlSystem": "",
+    "results": "The manual SolidWorks model produced the intended general geometry more successfully. The Python-generated model presented geometric inconsistencies, highlighting areas requiring improvement in the computational modelling approach.",
+    "analysis": "The exercise demonstrated the challenges of translating complex anatomical geometry into computationally generated CAD models. It also provided an opportunity to explore the differences between manual geometric construction and algorithm-driven modelling.",
+    "conclusion": "This was an initial modelling attempt rather than a finished biomedical engineering solution. Further iterations will focus on improving geometric accuracy, anatomical proportions, surface continuity and Python-based geometry generation.",
+    "requirements": "Geometric representation of the proximal femur, anatomical proportions, surface continuity and compatibility with CAD modelling workflows.",
+    "approach": "Constructed the initial geometry manually in SolidWorks, followed by an independent Python-based modelling attempt. Compared the resulting models to identify limitations in the computational geometry generation process.",
+    "gallery": [
+      "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp"
+    ],
+    "galleryCaptions": {
+      "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/capture.webp": "Proximal Femur"
+    },
+    "videos": [
+      {
+        "url": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/videos/a.i-vs.mp4",
+        "title": "A.I VS",
+        "caption": "Python vs Manual CAD Modelling – Proximal Femur",
+        "poster": "assets/projects/solidworks-modelling/proximal-femur-prosthesis-cad-modelling/videos/a.i-vs-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dkbHiYzM"
+      }
+    ],
+    "downloads": [],
+    "skills": []
+  },
+  {
+    "id": "parametric-spring-coil-design-python-driven-cad-automation",
+    "title": "Parametric Spring Coil Design – Python-Driven CAD Automation",
+    "category": "automation",
+    "subcategory": "SolidWorks Modelling",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-12",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp",
+    "summary": "Python-driven CAD automation demonstrating real-time modification of a spring coil model by changing its dimensions through a single input parameter.",
+    "tags": [
+      "CAD Automation",
+      "Python",
+      "SolidWorks API",
+      "Parametric Modelling",
+      "Spring Design",
+      "Mechanical Design",
+      "Engineering Automation",
+      "Computational Design"
+    ],
+    "software": [
+      "Python",
+      "SolidWorks",
+      "pywin32",
+      "COM Automation"
+    ],
+    "process": [
+      "Parametric Modelling",
+      "SolidWorks API Connection",
+      "Python Scripting",
+      "Dimension Modification",
+      "Model Rebuild",
+      "Automated Verification"
+    ],
+    "problem": "Traditional CAD modelling often requires manually editing multiple dimensions and features when modifying a design. This project explores how Python can automate the modification of a parametric spring coil model in SolidWorks, reducing repetitive manual operations.",
+    "objective": "- Automate modification of a spring coil using Python.\n- Control model dimensions through a single input value.\n- Establish communication between Python and SolidWorks.\n- Demonstrate parametric design and automated model updates.",
+    "mathModel": "The spring geometry is defined by parametric dimensions, including coil diameter, pitch, wire diameter and number of turns.\n\nThe helical path can be represented mathematically as:x(t) = R cos(t)\ny(t) = R sin(t)\nz(t) = (p / 2\\pi) t\n- (R) = coil radius\n- p = pitch\n- t = angular parameter\n",
+    "simulation": "Python was used to communicate with SolidWorks and modify model parameters programmatically. A single input value was used to initiate the model update, demonstrating automated parametric modification.",
+    "controlSystem": "",
+    "results": "The spring coil dimensions were successfully modified through Python without manually editing each individual dimension in the SolidWorks interface.",
+    "analysis": "The exercise demonstrates how parametric CAD and programming can work together to improve design efficiency. Instead of repeatedly modifying dimensions manually, a script can control the model through defined parameters.",
+    "conclusion": "CAD automation is more than simply creating geometry using code. It is about building workflows where engineering models respond to programmed inputs.\n\nThis experiment demonstrates the potential of Python-driven CAD automation in repetitive design tasks, parametric modelling and future engineering optimisation workflows.",
+    "requirements": "SolidWorks environment, Python installation, pywin32 library, parametric model with accessible dimensions and features",
+    "approach": "Developed a parametric spring coil in SolidWorks and established communication with the CAD environment using Python. Programmed dimensional updates through a single input parameter, allowing the model to rebuild automatically",
+    "gallery": [
+      "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp"
+    ],
+    "galleryCaptions": {
+      "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/capture.webp": "Screenshot of the spring coil model in SolidWorks"
+    },
+    "videos": [
+      {
+        "url": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/videos/2026-12-07-23-56-17.mp4",
+        "title": "2026 12 07 23 56 17",
+        "caption": "One Input. Entire Spring Model Updated | Python × SolidWorks",
+        "poster": "assets/projects/automation/parametric-spring-coil-design-python-driven-cad-automation/videos/2026-12-07-23-56-17-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dYmKCrae"
+      }
+    ],
+    "downloads": [],
+    "skills": []
+  },
+  {
+    "id": "2d-transient-heat-conduction-python-numerical-simulation",
+    "title": "2D Transient Heat Conduction – Python Numerical Simulation",
+    "category": "cfd",
+    "subcategory": "Computational Heat Transfer",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Simulation",
+    "date": "2026-12-12",
+    "featured": true,
+    "published": true,
+    "thumbnail": "",
+    "summary": "Development of a 2D transient heat conduction model using Python, finite difference methods and the FTCS scheme, with numerical stability analysis and temperature-field visualization.",
+    "tags": [
+      "Heat Transfer",
+      "Transient Heat Conduction",
+      "Fourier's Law",
+      "Finite Difference Method",
+      "FTCS",
+      "Numerical Analysis",
+      "Python",
+      "Thermal Modelling",
+      "Scientific Computing",
+      "Heat Diffusion"
+    ],
+    "software": [
+      "Python",
+      "NumPy",
+      "Matplotlib",
+      "VS Code"
+    ],
+    "process": [
+      "Governing Equation Derivation",
+      "Spatial Discretization",
+      "Temporal Discretization",
+      "FTCS Implementation",
+      "Stability Analysis",
+      "Numerical Computation",
+      "Temperature Visualization"
+    ],
+    "problem": "Heat conduction is a fundamental mode of heat transfer in engineering systems. This project revisits transient heat transfer by developing a two-dimensional numerical model to investigate how temperature changes across a solid medium with time.\n\nThe model was implemented in Python using the finite difference method, providing a computational approach to solving the transient heat conduction equation.",
+    "objective": "- Derive the 2D transient heat conduction equation from Fourier's law.\n- Discretize the governing equation using finite differences.\n- Implement the Forward Time Central Space (FTCS) scheme.\n- Apply the numerical stability criterion to determine the allowable time step.\n- Visualize temperature distribution and heat propagation over time.",
+    "mathModel": "The governing two-dimensional transient heat conduction equation is:\n∂T / ∂t = α (∂²T / ∂x² + ∂²T / ∂y²)\nWhere:\nα = k / (ρ cₚ)\nThe numerical discretization using FTCS is:\nTᵢ,ⱼⁿ⁺¹ = Tᵢ,ⱼⁿ + α Δt [ (Tᵢ₊₁,ⱼⁿ - 2Tᵢ,ⱼⁿ + Tᵢ₋₁,ⱼⁿ) / Δx² + (Tᵢ,ⱼ₊₁ⁿ - 2Tᵢ,ⱼⁿ + Tᵢ,ⱼ₋₁ⁿ) / Δy² ]\nNumerical stability criterion\nFor the explicit FTCS scheme, the stability condition is:\nΔt ≤ 1 / [ 2α ( 1/Δx² + 1/Δy² ) ]\nThis condition determines the maximum allowable time step for numerical stability.",
+    "simulation": "- Numerical method: Finite Difference Method (FDM).\n- Discretization scheme: Forward Time Central Space (FTCS).\n- Programming language: Python.\n- Numerical computation: NumPy.\n- Visualization: Matplotlib.\n- Output: Two-dimensional temperature distribution and transient heat propagation animation.",
+    "controlSystem": "",
+    "results": "The numerical model generated temperature distributions across the two-dimensional computational domain at successive time steps. Matplotlib was used to visualize the evolving temperature field and animate heat propagation.",
+    "analysis": "The exercise demonstrated the relationship between spatial discretization, temporal discretization and numerical stability.\n\nIt also highlighted the importance of selecting an appropriate time step when implementing explicit numerical schemes for transient heat transfer problems",
+    "conclusion": "This project reinforced the connection between Fourier's law, the heat diffusion equation and numerical analysis.\n\nImplementing the FTCS scheme provided practical experience in converting a governing partial differential equation into a computational model.\n\nIt also strengthened my understanding of numerical stability, finite difference discretization and scientific visualization using Python.",
+    "requirements": "Two-dimensional computational domain, defined initial and boundary conditions, thermal diffusivity, spatial grid resolution and explicit numerical stability criterion",
+    "approach": "Started from Fourier's law, derived the transient 2D heat conduction equation and implemented its finite difference approximation using the FTCS scheme. Used NumPy for numerical computation and Matplotlib for temperature-field visualization and animation. Applied the explicit stability criterion to determine the allowable time step.",
+    "gallery": [],
+    "galleryCaptions": {},
+    "videos": [
+      {
+        "url": "assets/projects/cfd/2d-transient-heat-conduction-python-numerical-simulation/videos/2026-12-03-21-42-37.mp4",
+        "title": "2026 12 03 21 42 37",
+        "caption": "2D Transient Heat Conduction Simulation | Python, NumPy & FTCS",
+        "poster": "assets/projects/cfd/2d-transient-heat-conduction-python-numerical-simulation/videos/2026-12-03-21-42-37-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dzDZ6uRZ"
+      }
+    ],
+    "downloads": [],
+    "skills": []
+  },
+  {
+    "id": "whitworth-quick-return-mechanism-3d-modelling-and-assembly",
+    "title": "Whitworth Quick-Return Mechanism – 3D Modelling and Assembly",
+    "category": "solidworks-modelling",
+    "subcategory": " Mechanisms",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "In Progress",
+    "date": "",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/3.webp",
+    "summary": "3D modelling and assembly of a Whitworth quick-return mechanism in SolidWorks, with planned kinematic analysis of its velocity and acceleration characteristics.",
+    "tags": [
+      "Whitworth Mechanism",
+      "Quick Return",
+      "Crank and Slotted Lever",
+      "Machine Design",
+      "Mechanical Linkages",
+      "3D CAD",
+      "Mechanical Assembly",
+      "Kinematic Analysis",
+      "Velocity Analysis",
+      "Acceleration Analysis"
+    ],
+    "software": [
+      "SolidWorks 2026"
+    ],
+    "process": [
+      "Component Modelling",
+      "Assembly Design",
+      "Mechanical Linkage Development",
+      "Motion Study",
+      "Velocity Analysis",
+      "Acceleration Analysis"
+    ],
+    "problem": "The Whitworth quick-return mechanism is a mechanical linkage commonly used in shaping machines to convert rotary motion into reciprocating motion. Its defining characteristic is the unequal time taken by the forward and return strokes.\n\nThis project involves developing a complete 3D CAD model from individual mechanical components and assembling them to represent the working mechanism.",
+    "objective": "Develop individual 3D models of the mechanism components.\n\nAssemble the components into a complete mechanical system.\n\nUnderstand the geometric arrangement and motion transmission.\n\nExtend the project into velocity and acceleration analysis",
+    "mathModel": "The mechanism operates through the conversion of rotary input motion into reciprocating output motion.\n\nThe planned kinematic analysis will investigate:\n\nAngular displacement and velocity of the driving crank.\n\nPosition and displacement of the sliding block.\n\nVelocity relationships between the crank, slotted lever and ram.\n\nLinear acceleration of the reciprocating output.",
+    "simulation": "Software: SolidWorks\n\nMethodology:\n\nIndividual component modelling.\n\nAssembly creation and component positioning.\n\nMechanical linkage arrangement.\n\nPlanned motion study and kinematic analysis.",
+    "controlSystem": "",
+    "results": "Individual components have been modelled and assembled into a complete Whitworth quick-return mechanism.\n\nVelocity and acceleration analysis will be undertaken as the next phase of the project.",
+    "analysis": "The project demonstrates the relationship between mechanical geometry, motion transmission and the conversion of rotary motion into reciprocating motion.\n\nThe quick-return characteristic is achieved through the geometry of the crank-and-slotted-lever arrangement, resulting in different durations for the working and return strokes.",
+    "conclusion": "The project provides practical experience in mechanical component modelling, assembly design and mechanism development.\n\nThe next phase will focus on quantifying the mechanism's kinematic behaviour through velocity and acceleration analysis.",
+    "requirements": "Accurate component geometry, appropriate mechanical joints and constraints, correct alignment of moving components, and realistic motion representation",
+    "approach": "The mechanism was developed by modelling its individual components in SolidWorks and subsequently assembling them into a complete mechanical system. The next stage involves studying its motion characteristics through kinematic analysis.",
+    "gallery": [
+      "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/3.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [
+      {
+        "url": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/videos/crank.mp4",
+        "title": "Whitworth Mechanism",
+        "caption": "Mechanism motion animation",
+        "poster": "assets/projects/solidworks-modelling/whitworth-quick-return-mechanism-3d-modelling-and-assembly/videos/crank-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LINKEDIN",
+        "url": "https://lnkd.in/p/deazFRXt"
+      }
+    ],
+    "downloads": [],
+    "skills": [
+      "solidworks-modelling"
+    ]
+  },
+  {
+    "id": "3d-modelling-of-my-laptop",
+    "title": "3D-Modelling Of My Laptop",
+    "category": "solidworks-modelling",
+    "subcategory": "",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-21",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly.webp",
+    "summary": "",
+    "tags": [],
+    "software": [
+      "SolidWorks"
+    ],
+    "process": [],
+    "problem": "",
+    "objective": "",
+    "mathModel": "",
+    "simulation": "",
+    "controlSystem": "",
+    "results": "",
+    "analysis": "",
+    "conclusion": "",
+    "requirements": "",
+    "approach": "",
+    "gallery": [
+      "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly.webp",
+      "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly2.webp",
+      "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/laptop_assembly3.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [
+      {
+        "url": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/videos/solidworks.mp4",
+        "title": "SolidWorks",
+        "caption": "",
+        "poster": "assets/projects/solidworks-modelling/3d-modelling-of-my-laptop/videos/solidworks-poster.webp"
+      }
+    ],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dXJdPy23"
+      }
+    ],
+    "downloads": [],
+    "skills": [
+      "solidworks-modelling"
+    ]
+  },
+  {
+    "id": "a-collection-of-my-models-from-solidworks",
+    "title": "A collection of my models from SolidWorks",
+    "category": "solidworks-modelling",
+    "subcategory": "",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-21",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/capture.webp",
+    "summary": "",
+    "tags": [],
+    "software": [
+      "SolidWorks"
+    ],
+    "process": [],
+    "problem": "",
+    "objective": "",
+    "mathModel": "",
+    "simulation": "",
+    "controlSystem": "",
+    "results": "",
+    "analysis": "",
+    "conclusion": "",
+    "requirements": "",
+    "approach": "",
+    "gallery": [
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/capture.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/mirror.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/my_study_table.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/rim.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/samsung.webp",
+      "assets/projects/solidworks-modelling/a-collection-of-my-models-from-solidworks/study-table.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [],
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://lnkd.in/p/dxV26JSa"
+      }
+    ],
+    "downloads": [],
+    "skills": [
+      "solidworks-modelling"
+    ]
+  },
+  {
+    "id": "basic-modelling-of-a-heat-sink-in-solidworks",
+    "title": "Basic Modelling Of a heat sink in SolidWorks",
+    "category": "solidworks-modelling",
+    "subcategory": "",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-12-22",
+    "featured": true,
+    "published": true,
+    "thumbnail": "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/heat_sink.webp",
+    "summary": "",
+    "tags": [],
+    "software": [
+      "SolidWorks"
+    ],
+    "process": [],
+    "problem": "",
+    "objective": "",
+    "mathModel": "",
+    "simulation": "",
+    "controlSystem": "",
+    "results": "",
+    "analysis": "",
+    "conclusion": "",
+    "requirements": "",
+    "approach": "",
+    "gallery": [
+      "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/fan.webp",
+      "assets/projects/solidworks-modelling/basic-modelling-of-a-heat-sink-in-solidworks/heat_sink.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [],
+    "links": [],
+    "downloads": [],
+    "skills": [
+      "solidworks-modelling"
+    ]
   }
 ]
