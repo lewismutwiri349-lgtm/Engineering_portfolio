@@ -27,6 +27,10 @@
     {
       "value": "thermal",
       "label": "Thermal"
+    },
+    {
+      "value": "machine-learning",
+      "label": "Machine Learning"
     }
   ],
   "skills": [
@@ -49,6 +53,10 @@
     {
       "value": "solidworks-modelling",
       "label": "SolidWorks Modelling"
+    },
+    {
+      "value": "python",
+      "label": "Python"
     }
   ]
 }
