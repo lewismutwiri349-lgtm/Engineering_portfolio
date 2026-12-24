@@ -17,20 +17,8 @@
       "label": "Multiphysics"
     },
     {
-      "value": "solidworks-modelling",
-      "label": "SolidWorks Modelling"
-    },
-    {
-      "value": "automation",
-      "label": "Automation"
-    },
-    {
-      "value": "thermal",
-      "label": "Thermal"
-    },
-    {
-      "value": "machine-learning",
-      "label": "Machine Learning"
+      "value": "numerical-methods",
+      "label": "Numerical Methods"
     }
   ],
   "skills": [
@@ -51,12 +39,8 @@
       "label": "Control Systems"
     },
     {
-      "value": "solidworks-modelling",
-      "label": "SolidWorks Modelling"
-    },
-    {
-      "value": "python",
-      "label": "Python"
+      "value": "numerical-methods-python-scientific-computing",
+      "label": "- Numerical Methods - Python Scientific Computing"
     }
   ]
 }

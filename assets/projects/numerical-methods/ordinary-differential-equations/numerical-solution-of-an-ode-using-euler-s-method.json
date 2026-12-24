@@ -1,0 +1,53 @@
+{
+  "id": "numerical-solution-of-an-ode-using-euler-s-method",
+  "title": "Numerical Solution of an ODE Using Euler's Method",
+  "category": "numerical-methods",
+  "subcategory": "Ordinary Differential Equations",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "Completed",
+  "date": "",
+  "featured": true,
+  "published": true,
+  "thumbnail": "assets/projects/numerical-methods/numerical-solution-of-an-ode-using-euler-s-method/euler.webp",
+  "summary": "Python implementation of Euler's method for solving an ordinary differential equation, investigating step-size sensitivity and comparing numerical results against an analytical solution.",
+  "tags": [
+    "Euler Method",
+    "Numerical Analysis",
+    "Ordinary Differential Equations",
+    "Numerical Integration",
+    "Step Size",
+    "Error Analysis",
+    "Scientific Computing"
+  ],
+  "software": [
+    "VS CODE-PYTHON",
+    "NumPy",
+    "Matplotlib"
+  ],
+  "process": [],
+  "problem": "Numerical solutions of ordinary differential equations are often approximations of the true analytical solution. This project investigates the accuracy of Euler's method and how the integration step size influences numerical error",
+  "objective": "- Implement Euler's method using Python.\n- Solve an initial-value problem over a specified interval.\n- Compare numerical results with the exact analytical solution.\n- Investigate the influence of step size on accuracy.\n- Understand numerical error and solution convergence",
+  "mathModel": "Euler's method:\nyₙ₊₁ = yₙ + h · f(xₙ, yₙ)\nWhere:\n• yₙ: Current numerical solution.\n• h: Integration step size.\n• f(xₙ, yₙ): Derivative evaluated at the current point.",
+  "simulation": "Implemented using Python to perform numerical integration with different step sizes. The resulting approximations were compared against the analytical solution at the endpoint \\(x=4\\).\n\nSoftware:\n- Python\n- NumPy (if used)\n- Matplotlib (if used)",
+  "controlSystem": "",
+  "results": "Step size\tEuler result at x = 4\n0.5\t7.00\n0.1\t3.80\n0.01\t3.08\nExact\t3.21875",
+  "analysis": "The results demonstrate the sensitivity of Euler's method to the integration step size.\n\nAt \\(h=0.5\\), the numerical approximation deviated significantly from the analytical result. Reducing the step size to 0.1 and subsequently 0.01 improved the approximation.\n\nThis illustrates the importance of step-size selection when applying numerical integration techniques. A program executing successfully does not necessarily guarantee an accurate numerical result.",
+  "conclusion": "- Numerical accuracy depends on the integration step size.\n- Euler's method is a first-order numerical integration technique.\n- Analytical solutions provide an important means of validating numerical implementations.\n- Smaller step sizes generally improve Euler approximations for sufficiently smooth problems.",
+  "requirements": "",
+  "approach": "",
+  "gallery": [
+    "assets/projects/numerical-methods/numerical-solution-of-an-ode-using-euler-s-method/euler.webp"
+  ],
+  "galleryCaptions": {},
+  "videos": [],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://lnkd.in/p/dPh6NFmc"
+    }
+  ],
+  "downloads": [],
+  "skills": [
+    "numerical-methods-python-scientific-computing"
+  ]
+}
