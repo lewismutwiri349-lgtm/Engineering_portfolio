@@ -56,6 +56,7 @@
       <button class="admin-nav-item" data-admin-tab="achievements"><span>✦</span> Achievements <em id="navAchievementsCount">—</em></button>
       <div class="admin-sidebar__divider"></div>
       <p class="admin-sidebar__label">TOOLS</p>
+      <button class="admin-nav-item" data-admin-tab="hero-images"><span>▧</span> Specialization Heroes</button>
       <button class="admin-nav-item" data-admin-tab="sync"><span>↗</span> GitHub Sync</button>
       <button class="admin-nav-item" data-admin-tab="help"><span>?</span> Workflow Guide</button>
     </aside>
@@ -112,6 +113,28 @@
         <div id="achievementsAdminList" class="admin-editor-list"></div>
       </section>
 
+      <!-- SPECIALIZATION HERO IMAGES -->
+      <section class="admin-tab-panel" data-admin-panel="hero-images">
+        <div class="admin-panel-heading"><div><p class="eyebrow">SITE IMAGES</p><h2>Specialization Hero Images</h2><p>Upload an SVG for each specialization page. Files are committed to <code>assets/images/</code> in the connected GitHub repository and deployed with the site.</p></div></div>
+        <div class="admin-editor-list admin-hero-upload-list">
+          <article class="admin-editor-card" data-hero-card="control-systems">
+            <div class="admin-editor-card__header"><h3>Control Systems</h3></div>
+            <div class="admin-hero-upload-preview"><img src="assets/images/control-systems-hero.svg" data-hero-preview data-fallback="assets/images/hero-bird.svg" alt="Current Control Systems hero preview"><span>Target: <code>assets/images/control-systems-hero.svg</code></span></div>
+            <label class="btn-secondary admin-hero-upload-button" for="controlSystemsHeroInput">Choose SVG hero image</label>
+            <input id="controlSystemsHeroInput" type="file" accept=".svg,image/svg+xml" class="visually-hidden" data-hero-upload="control-systems">
+            <p class="admin-message" role="status" aria-live="polite" data-hero-status></p>
+          </article>
+          <article class="admin-editor-card" data-hero-card="machine-learning">
+            <div class="admin-editor-card__header"><h3>Machine Learning</h3></div>
+            <div class="admin-hero-upload-preview"><img src="assets/images/machine-learning-hero.svg" data-hero-preview data-fallback="assets/images/hero-bird.svg" alt="Current Machine Learning hero preview"><span>Target: <code>assets/images/machine-learning-hero.svg</code></span></div>
+            <label class="btn-secondary admin-hero-upload-button" for="machineLearningHeroInput">Choose SVG hero image</label>
+            <input id="machineLearningHeroInput" type="file" accept=".svg,image/svg+xml" class="visually-hidden" data-hero-upload="machine-learning">
+            <p class="admin-message" role="status" aria-live="polite" data-hero-status></p>
+          </article>
+        </div>
+        <div class="admin-warning"><strong>Before uploading</strong><p>Connect GitHub Sync with a repository-scoped token that has Contents read/write permission. SVG files must be 2 MB or smaller.</p></div>
+      </section>
+
       <!-- SYNC -->
       <section class="admin-tab-panel" data-admin-panel="sync">
         <div class="admin-panel-heading"><div><p class="eyebrow">DEPLOYMENT</p><h2>GitHub Sync</h2><p>Configure the repository used by the admin workspace to publish static content.</p></div></div>
@@ -127,6 +150,7 @@
           <article class="admin-guide-card"><span>02</span><h3>Write the model → result chain</h3><p>Fill only the sections that apply: overview, objective, mathematical model, simulation method, control system, results, analysis. Empty sections are hidden on the site.</p></article>
           <article class="admin-guide-card"><span>03</span><h3>Add media</h3><p>Images: PNG/JPG are converted to WebP, ★ sets the cover. Videos: MP4/WebM up to 24 MB are uploaded to the repo; larger or longer ones go on YouTube — paste the link instead.</p></article>
           <article class="admin-guide-card"><span>04</span><h3>Save to GitHub</h3><p>Uploads media, commits the project file and rebuilds projects.json. Cloudflare Pages redeploys in about a minute. "Publish &amp; save" toggles visibility in one click.</p></article>
+          <article class="admin-guide-card"><span>05</span><h3>Set specialization hero images</h3><p>Open <strong>Specialization Heroes</strong> in the sidebar and upload an SVG for Control Systems or Machine Learning. The selected image is committed under <code>assets/images/</code>.</p></article>
         </div>
         <div class="admin-warning"><strong>Content integrity</strong><p>This admin is intentionally data-driven. Do not use it to claim employment, certifications, client work, simulation results, awards or professional qualifications that are not supported by your actual records.</p></div>
       </section>
@@ -143,5 +167,6 @@
 <script src="assets/js/project-store.js"></script>
 <script src="assets/js/projects-admin.js"></script>
 <script src="assets/js/admin-content.js"></script>
+<script src="assets/js/specialization-hero-admin.js"></script>
 </body>
 </html>
