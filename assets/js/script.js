@@ -47,7 +47,7 @@
   }
 
   const SKILLS = {
-    "multiphysics-simulation": { name: "Multiphysics Simulation", icon: "layers", desc: "Coupled thermal, fluid, structural and electromechanical models — building and learning with COMSOL and ANSYS." },
+    "multiphysics-simulation": { name: "Multiphysics Simulation", icon: "layers", desc: "Coupled thermal, fluid, structural and electromechanical models — tested with OpenFOAM and OpenModelica." },
     "physics-based-modelling": { name: "Physics-based Modelling", icon: "fx", desc: "Turning a physical system into governing equations, assumptions and boundary conditions before simulating it." },
     "finite-element-analysis": { name: "Finite Element Analysis (FEA)", icon: "mesh", desc: "Stress, deflection, thermal and modal simulation to validate designs before they're built." },
     "cfd": { name: "Computational Fluid Dynamics (CFD)", icon: "flow", desc: "Airflow, heat transfer and fluid flow simulation for thermal and aerodynamic performance." },
@@ -57,7 +57,10 @@
     "control-engineering": { name: "Control Systems", icon: "sliders", desc: "Feedback control, PID tuning, stability and response analysis for simulated and physical systems." },
     "digital-twins": { name: "Digital Twins", icon: "cube", desc: "Exploring simulation-driven, physics-informed models that mirror a physical system's behaviour." },
     "embedded-systems": { name: "Embedded Systems", icon: "chip", desc: "Microcontroller-based hardware and firmware for sensing, actuation and closed-loop control." },
-    "matlab": { name: "MATLAB & Simulink", icon: "fx", desc: "Numerical computing, system simulation and controller design." },
+    "matlab": { name: "MATLAB & Simulink", icon: "fx", desc: "Beginner level: numerical computing, system simulation and controller design." },
+    "openfoam": { name: "OpenFOAM", icon: "flow", desc: "Tested CFD simulations for fluid flow, heat transfer and solver setup." },
+    "openmodelica": { name: "OpenModelica", icon: "layers", desc: "Tested system modelling and simulation of dynamic physical systems." },
+    "machine-learning": { name: "Machine Learning", icon: "chart", desc: "Still learning: applying data-driven methods to mechanical engineering problems." },
     "cpp": { name: "C++", icon: "code", desc: "Systems and embedded programming in C++." },
     "research-development": { name: "Research & Development", icon: "bulb", desc: "Early-stage concept development, prototyping and applied engineering research." },
   };
@@ -65,7 +68,7 @@
   const EXPERTISE_GROUPS = [
     { title: "Simulation & Modelling", skills: ["multiphysics-simulation", "physics-based-modelling", "finite-element-analysis", "cfd", "numerical-analysis", "thermodynamics"] },
     { title: "Controls & Dynamics", skills: ["control-engineering", "dynamic-systems", "digital-twins", "embedded-systems"] },
-    { title: "Tools & Research", skills: ["matlab", "cpp", "research-development"] },
+    { title: "Tools & Research", skills: ["openfoam", "openmodelica", "matlab", "cpp", "machine-learning", "research-development"] },
   ];
 
   /* ---------------------------------------------------------
@@ -1182,8 +1185,8 @@
       '</div></section>' +
       '<section class="section"><div class="container">' +
       '<p class="eyebrow">Software &amp; methods</p><h2 class="section-title">Technical Stack</h2>' +
-      '<div class="tech-grid"><span>ANSYS Mechanical</span><span>ANSYS Fluent</span><span>MATLAB</span><span>Simulink</span><span>Python</span><span>SolidWorks</span><span>C/C++</span><span>Arduino</span><span>ESP32</span><span>GD&amp;T</span><span>DFMA</span></div>' +
-      '<p style="margin-top:1rem;">Currently learning: COMSOL Multiphysics, ODE / PDE modelling, system identification.</p>' +
+      '<div class="tech-grid"><span>OpenFOAM</span><span>OpenModelica</span><span>Python</span><span>SolidWorks</span><span>C/C++</span><span>Arduino</span><span>ESP32</span><span>GD&amp;T</span><span>DFMA</span></div>' +
+      '<p style="margin-top:1rem;">Beginner / learning: ANSYS Mechanical, ANSYS Fluent, MATLAB, Simulink, COMSOL Multiphysics and Machine Learning.</p>' +
       '</div></section>'
     );
   }
