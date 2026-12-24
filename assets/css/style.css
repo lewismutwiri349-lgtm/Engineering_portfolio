@@ -1,39 +1,43 @@
 /* =========================================================
    Lewis Mutwiri — Engineering Portfolio
-   Design system: "Flight Deck" — cockpit instrumentation as
-   signature motif (mechanical engineer + future pilot): an
-   attitude-ring HUD, engaged-state cyan glow, sunrise amber
-   for calls to action. Two moods, one system: "Cockpit" (dark,
-   default) and "Daylight" (light, clean-lab bright) via the
-   existing theme toggle.
+   Design system: high-contrast charcoal and slate neutrals with
+   one warm accent reserved for links and interactive emphasis.
+   The existing theme toggle provides dark and light variants.
    ========================================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   /* ---- color tokens ---- */
-  --graphite:      #0A0E14;
-  --graphite-2:    #101826;
-  --panel:         #16202F;
-  --silver:        #EDF2F7;
-  --silver-dim:    #93A2B8;
-  --cyan:          #3FD0FF;
-  --cyan-deep:     #2AA9D6;
-  --amber:         #FF9B42;
-  --amber-bright:  #FFB066;
-  --emerald:       #34D399;
-  --line:          rgba(63, 208, 255, 0.14);
-  --line-strong:   rgba(63, 208, 255, 0.32);
+  --graphite:      #111315;
+  --graphite-2:    #191C1F;
+  --panel:         #222629;
+  --silver:        #F1F2F0;
+  --silver-dim:    #B1B6B7;
+  --accent:        #F2A261;
+  --accent-bright: #FFC17D;
+  --accent-strong: #C77936;
+  --accent-contrast: #1B130D;
+  --accent-on-dark: #F2A261;
+  --accent-contrast-on-dark: #1B130D;
+  --cyan:          var(--accent);
+  --cyan-deep:     var(--accent-strong);
+  --amber:         var(--accent);
+  --amber-bright:  var(--accent-bright);
+  --emerald:       #45C994;
+  --line:          rgba(177, 182, 183, 0.15);
+  --line-strong:   rgba(177, 182, 183, 0.3);
   --white:         #FFFFFF;
+  --accent-soft:   color-mix(in srgb, var(--accent) 12%, transparent);
 
-  /* ---- surfaces (Cockpit theme, default) ---- */
+  /* ---- surfaces (dark theme, default) ---- */
   --bg:           var(--graphite);
   --bg-alt:       var(--graphite-2);
   --surface:      var(--panel);
   --text:         var(--silver);
   --text-soft:    var(--silver-dim);
   --border:       var(--line);
-  --nav-bg:       rgba(10, 14, 20, 0.82);
+  --nav-bg:       rgba(17, 19, 21, 0.9);
 
   /* aliases kept for legacy selectors referencing brass/blueprint */
   --brass:         var(--amber);
@@ -54,22 +58,27 @@
   --shadow-sm: 0 1px 2px rgba(0,0,0,0.25), 0 1px 1px rgba(0,0,0,0.15);
   --shadow-md: 0 10px 34px rgba(0,0,0,0.38);
   --shadow-lg: 0 26px 64px rgba(0,0,0,0.5);
-  --glow-cyan: 0 0 24px rgba(63,208,255,0.25);
+  --glow-cyan: 0 0 14px rgba(242,162,97,0.12);
   --ease: cubic-bezier(.22,.9,.32,1);
 }
 
-/* Daylight — light, bright, "clean laboratory" mood */
+/* Light theme keeps the same accent hue with a darker, readable shade. */
 [data-theme="light"] {
-  --bg:        #F4F7FA;
-  --bg-alt:    #E7EDF3;
+  --bg:        #F4F3F0;
+  --bg-alt:    #EAE8E3;
   --surface:   #FFFFFF;
-  --text:      #0A0E14;
-  --text-soft: #48566B;
-  --border:    rgba(10, 30, 50, 0.12);
-  --nav-bg:    rgba(244, 247, 250, 0.86);
-  --shadow-md: 0 10px 30px rgba(11, 31, 51, 0.10);
-  --shadow-lg: 0 24px 60px rgba(11, 31, 51, 0.16);
-  --cyan-deep: #1B87B0;
+  --text:      #17191A;
+  --text-soft: #53585A;
+  --border:    rgba(23, 25, 26, 0.14);
+  --nav-bg:    rgba(244, 243, 240, 0.92);
+  --shadow-md: 0 10px 30px rgba(23, 25, 26, 0.09);
+  --shadow-lg: 0 24px 60px rgba(23, 25, 26, 0.13);
+  --accent:    #824000;
+  --accent-bright: #713800;
+  --accent-strong: #713800;
+  --accent-contrast: #FFFFFF;
+  --cyan-deep: var(--accent-strong);
+  --emerald: #1E724F;
 }
 
 /* ---------------------------------------------------------
@@ -121,8 +130,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   position: absolute;
   left: -999px;
   top: 0;
-  background: var(--brass);
-  color: var(--blueprint-deep);
+  background: var(--accent);
+  color: var(--accent-contrast);
   font-family: var(--font-mono);
   font-size: .85rem;
   padding: .75em 1.2em;
@@ -291,16 +300,16 @@ header {
   opacity: .22;
   filter: saturate(.6) brightness(.9);
 }
-/* atmospheric glow — sunrise amber upper-right, cyan lower-left, graphite base */
+/* restrained warm accent and neutral light over the dark hero surface */
 .hero::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(ellipse 65% 55% at 82% 18%, rgba(255,155,66,.16), transparent 60%),
-    radial-gradient(ellipse 60% 65% at 12% 85%, rgba(63,208,255,.14), transparent 60%),
-    linear-gradient(180deg, rgba(10,14,20,.72) 0%, rgba(10,14,20,.4) 40%, rgba(10,14,20,.85) 100%);
+    radial-gradient(ellipse 60% 55% at 82% 18%, rgba(242,162,97,.08), transparent 62%),
+    radial-gradient(ellipse 65% 70% at 12% 85%, rgba(177,182,183,.045), transparent 64%),
+    linear-gradient(180deg, rgba(17,19,21,.78) 0%, rgba(17,19,21,.48) 40%, rgba(17,19,21,.9) 100%);
 }
 
 /* optional signature element — attitude-ring HUD, markup added on key hero sections */
@@ -343,10 +352,10 @@ header {
    panel, so readability can't depend on where the face happens to be */
 .hero--photo::after {
   background:
-    radial-gradient(ellipse 60% 50% at 85% 15%, rgba(255,155,66,.14), transparent 60%),
-    radial-gradient(ellipse 55% 60% at 10% 90%, rgba(63,208,255,.12), transparent 60%),
-    linear-gradient(100deg, rgba(10,14,20,.92) 0%, rgba(10,14,20,.72) 42%, rgba(10,14,20,.5) 68%, rgba(10,14,20,.8) 100%),
-    linear-gradient(180deg, rgba(10,14,20,.35) 0%, transparent 30%, rgba(10,14,20,.65) 100%);
+    radial-gradient(ellipse 60% 50% at 85% 15%, rgba(242,162,97,.08), transparent 60%),
+    radial-gradient(ellipse 55% 60% at 10% 90%, rgba(177,182,183,.045), transparent 62%),
+    linear-gradient(100deg, rgba(17,19,21,.94) 0%, rgba(17,19,21,.76) 42%, rgba(17,19,21,.56) 68%, rgba(17,19,21,.84) 100%),
+    linear-gradient(180deg, rgba(17,19,21,.4) 0%, transparent 30%, rgba(17,19,21,.68) 100%);
 }
 
 .hero-content {
@@ -356,7 +365,7 @@ header {
   padding: 120px 24px 88px;
   width: 100%;
 }
-.hero-content .eyebrow { color: var(--amber-bright); }
+.hero-content .eyebrow { color: var(--accent-on-dark); }
 .hero-content h1 {
   animation: rise .8s var(--ease) both;
 }
@@ -376,6 +385,20 @@ header {
   animation: rise .8s .18s var(--ease) both;
 }
 .hero .buttons { animation: rise .8s .26s var(--ease) both; }
+.hero .buttons .btn-primary,
+.hero .buttons .btn-accent {
+  background: var(--accent-on-dark);
+  color: var(--accent-contrast-on-dark);
+}
+.hero .buttons .btn-secondary {
+  border-color: rgba(241,242,240,.38);
+  color: var(--silver);
+  background: rgba(241,242,240,.05);
+}
+.hero .buttons .btn-secondary:hover {
+  border-color: var(--accent-on-dark);
+  background: rgba(242,162,97,.1);
+}
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(18px); }
@@ -397,17 +420,17 @@ header {
   cursor: pointer;
 }
 .btn-primary {
-  background: linear-gradient(135deg, var(--amber), #E8823A);
-  color: #2B1200;
+  background: var(--accent);
+  color: var(--accent-contrast);
 }
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(255,155,66,.3); filter: brightness(1.06); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 20%, transparent); filter: brightness(1.06); }
 
 .btn-secondary {
-  border-color: rgba(237,242,247,.4);
-  color: var(--silver);
-  background: rgba(237,242,247,.05);
+  border-color: var(--border);
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface) 30%, transparent);
 }
-.btn-secondary:hover { transform: translateY(-2px); border-color: var(--silver); background: rgba(237,242,247,.12); }
+.btn-secondary:hover { transform: translateY(-2px); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); }
 
 /* on light, non-hero contexts (e.g. buttons inside cards) */
 .section .btn-secondary {
@@ -415,7 +438,7 @@ header {
   color: var(--text);
   background: transparent;
 }
-.section .btn-secondary:hover { border-color: var(--blueprint); }
+.section .btn-secondary:hover { border-color: var(--accent); }
 
 /* ---------------------------------------------------------
    Sections
@@ -590,7 +613,7 @@ a.card { display: block; }
 .expertise-icon svg { width: 24px; height: 24px; }
 .expertise-card:hover .expertise-icon {
   background: var(--brass);
-  color: #1B1204;
+  color: var(--accent-contrast);
   transform: scale(1.06);
 }
 
@@ -785,6 +808,7 @@ footer {
   font-size: .88rem;
 }
 footer a { color: var(--brass-bright); }
+[data-theme="light"] footer a { color: var(--accent-on-dark); }
 footer p { color: #C7D2DB; margin: 0; }
 
 /* ---------------------------------------------------------
@@ -910,7 +934,7 @@ footer p { color: #C7D2DB; margin: 0; }
   gap: 18px;
 }
 .achievement-card--featured {
-  border-color: rgba(192, 138, 78, 0.45);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   box-shadow: var(--shadow-md);
 }
 .achievement-card__thumb {
@@ -946,19 +970,19 @@ footer p { color: #C7D2DB; margin: 0; }
   justify-content: center;
   padding: 6px 10px;
   border-radius: 999px;
-  background: rgba(27, 74, 114, 0.1);
-  color: var(--blueprint);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  color: var(--accent);
   font-family: var(--font-mono);
   font-size: .7rem;
   text-transform: uppercase;
   letter-spacing: .08em;
 }
 .achievement-badge--featured {
-  background: rgba(192, 138, 78, 0.2);
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   color: var(--brass);
 }
 .achievement-badge--category {
-  background: rgba(11, 31, 51, 0.08);
+  background: var(--bg-alt);
 }
 .achievement-card__issuer,
 .achievement-card__meta,
@@ -1019,7 +1043,7 @@ footer p { color: #C7D2DB; margin: 0; }
 .achievement-modal__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(11, 31, 51, 0.72);
+  background: rgba(17, 19, 21, 0.78);
 }
 .achievement-modal__panel {
   position: relative;
@@ -1161,7 +1185,7 @@ footer p { color: #C7D2DB; margin: 0; }
   box-shadow: var(--shadow-sm);
 }
 .achievement-admin-item--featured {
-  border-color: rgba(192, 138, 78, 0.4);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
 }
 .achievement-admin-item__header {
   display: flex;
@@ -1259,21 +1283,39 @@ footer p { color: #C7D2DB; margin: 0; }
 
 /* =========================================================
    SPECIALIZATION PAGES
-   Each discipline (DFMA / FEA / CFD / EACG / Control Systems)
-   gets its own accent color and a small CSS-only "signature"
+   Disciplines share the site's single accent and a small CSS-only "signature"
    visual — no heavy JS/particle libraries, so it stays fast
    and works the same in reduced-motion mode (which the global
    media query above already disables animation for).
 ========================================================= */
-body[data-spec="dfma"]    { --spec-accent: #FF9B42; --spec-accent-soft: rgba(255,155,66,.14); }
-body[data-spec="fea"]     { --spec-accent: #FB6F6F; --spec-accent-soft: rgba(251,111,111,.14); }
-body[data-spec="cfd"]     { --spec-accent: #2DD4BF; --spec-accent-soft: rgba(45,212,191,.14); }
-body[data-spec="eacg"]    { --spec-accent: #A78BFA; --spec-accent-soft: rgba(167,139,250,.14); }
-body[data-spec="control"] { --spec-accent: #F472B6; --spec-accent-soft: rgba(244,114,182,.14); }
+body[data-spec="dfma"],
+body[data-spec="fea"],
+body[data-spec="cfd"],
+body[data-spec="eacg"],
+body[data-spec="control"],
+body[data-spec="machine-learning"],
+body[data-spec="cad"],
+body[data-spec="aerospace"],
+body[data-spec="marine"] {
+  --spec-accent: var(--accent);
+  --spec-accent-soft: var(--accent-soft);
+}
+body[data-spec="old-projects"] {
+  --spec-accent: var(--text-soft);
+  --spec-accent-soft: var(--bg-alt);
+}
 
 .spec-hero { position: relative; overflow: hidden; }
 .spec-hero .eyebrow { color: var(--spec-accent); }
 .spec-hero .eyebrow::before { background: var(--spec-accent); }
+[data-theme="light"] .spec-hero .eyebrow,
+[data-theme="light"] .spec-hero .spec-badge {
+  color: var(--accent-on-dark);
+  border-color: var(--accent-on-dark);
+}
+[data-theme="light"] .spec-hero .eyebrow::before {
+  background: var(--accent-on-dark);
+}
 .spec-badge {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--font-mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
@@ -1283,7 +1325,7 @@ body[data-spec="control"] { --spec-accent: #F472B6; --spec-accent-soft: rgba(244
 .btn-accent {
   display: inline-flex; align-items: center; gap: .5em;
   padding: 13px 26px; border-radius: 4px; font-weight: 600; font-size: .95rem;
-  background: var(--spec-accent); color: #fff; border: 1px solid transparent;
+  background: var(--spec-accent); color: var(--accent-contrast); border: 1px solid transparent;
   transition: transform .2s var(--ease), box-shadow .2s var(--ease), filter .2s var(--ease);
 }
 .btn-accent:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); filter: brightness(1.08); }
@@ -1376,10 +1418,6 @@ body[data-spec="control"] { --spec-accent: #F472B6; --spec-accent-soft: rgba(244
 @media (max-width: 720px) {
   .spec-hero .container { grid-template-columns: 1fr !important; }
 }
-body[data-spec="cad"] { --spec-accent: #3FD0FF; --spec-accent-soft: rgba(63,208,255,.14); }
-body[data-spec="aerospace"]    { --spec-accent: #3FD0FF; --spec-accent-soft: rgba(63,208,255,.14); }
-body[data-spec="marine"]       { --spec-accent: #2DD4BF; --spec-accent-soft: rgba(45,212,191,.14); }
-body[data-spec="old-projects"] { --spec-accent: #8A96A3; --spec-accent-soft: rgba(138,150,163,.14); }
 .spec-cad-wire { animation: cadRotate 8s linear infinite; transform-origin: 200px 125px; }
 @keyframes cadRotate { to { transform: rotate(360deg); } }
 /* ---------------------------------------------------------
@@ -1411,7 +1449,7 @@ body[data-spec="old-projects"] { --spec-accent: #8A96A3; --spec-accent-soft: rgb
 .project-status--in-progress,
 .project-status--simulation,
 .project-status--design {
-  border-color:rgba(255,155,66,.45);
+  border-color:color-mix(in srgb, var(--accent) 48%, transparent);
   color:var(--amber);
 }
 .project-status--completed {
@@ -1421,8 +1459,8 @@ body[data-spec="old-projects"] { --spec-accent: #8A96A3; --spec-accent-soft: rgb
 .project-status--research,
 .project-status--upcoming,
 .project-status--planned {
-  border-color:rgba(63,208,255,.35);
-  color:var(--cyan);
+  border-color:color-mix(in srgb, var(--accent) 38%, transparent);
+  color:var(--accent);
 }
 .content-card .thumb {
   margin:-1px -1px 1rem;
@@ -1454,12 +1492,12 @@ body[data-spec="old-projects"] { --spec-accent: #8A96A3; --spec-accent-soft: rgb
 }
 .nav-toggle span { display:block; height:2px; margin:5px 0; background:currentColor; border-radius:2px; transition:transform .2s var(--ease), opacity .2s var(--ease); }
 .content-card-meta { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:.25rem; }
-.content-badge { display:inline-flex; align-items:center; padding:.25rem .55rem; border-radius:999px; border:1px solid rgba(255,155,66,.4); color:var(--amber); font:500 .68rem/1.2 var(--font-mono); text-transform:uppercase; letter-spacing:.06em; }
+.content-badge { display:inline-flex; align-items:center; padding:.25rem .55rem; border-radius:999px; border:1px solid color-mix(in srgb, var(--accent) 40%, transparent); color:var(--accent); font:500 .68rem/1.2 var(--font-mono); text-transform:uppercase; letter-spacing:.06em; }
 .content-details { margin-top:1rem; border-top:1px solid var(--border); padding-top:.75rem; }
 .content-details summary { cursor:pointer; color:var(--cyan); font:500 .78rem var(--font-mono); text-transform:uppercase; letter-spacing:.06em; }
 .content-details div { padding-top:.7rem; }
 .event-location { font-size:.88rem; }
-.project-status--upcoming { border-color:rgba(63,208,255,.35); color:var(--cyan); }
+.project-status--upcoming { border-color:color-mix(in srgb, var(--accent) 38%, transparent); color:var(--accent); }
 .project-status--past { border-color:var(--border); color:var(--text-soft); }
 .project-status--unscheduled { color:var(--text-soft); }
 .content-filter-bar { margin:0 auto 1.5rem; max-width:var(--maxw); padding-left:24px; padding-right:24px; }
@@ -1568,7 +1606,7 @@ body[data-spec="old-projects"] { --spec-accent: #8A96A3; --spec-accent-soft: rgb
 .play-badge {
   position: absolute; left: 10px; bottom: 10px; padding: 4px 9px; border-radius: 999px;
   font-family: var(--font-mono); font-size: .68rem; letter-spacing: .06em;
-  background: rgba(5, 12, 20, .78); color: var(--cyan); border: 1px solid var(--line-strong);
+  background: rgba(17, 19, 21, .78); color: var(--cyan); border: 1px solid var(--line-strong);
 }
 
 /* ---- Project case-study layout ---- */

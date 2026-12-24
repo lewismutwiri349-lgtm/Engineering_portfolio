@@ -1286,19 +1286,19 @@
     wrap.setAttribute("aria-hidden", "true");
     wrap.innerHTML =
       '<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" fill="none">' +
-      '<circle cx="200" cy="200" r="180" stroke="rgba(63,208,255,.16)" stroke-width="1"/>' +
-      '<circle cx="200" cy="200" r="140" stroke="rgba(63,208,255,.26)" stroke-width="1"/>' +
-      '<g class="ring-rotate" stroke="rgba(63,208,255,.5)" stroke-width="1.5">' +
+      '<circle cx="200" cy="200" r="180" stroke="var(--accent-on-dark)" opacity=".16" stroke-width="1"/>' +
+      '<circle cx="200" cy="200" r="140" stroke="var(--accent-on-dark)" opacity=".26" stroke-width="1"/>' +
+      '<g class="ring-rotate" stroke="var(--accent-on-dark)" opacity=".5" stroke-width="1.5">' +
       '<path d="M200 20 L200 45 M200 355 L200 380 M20 200 L45 200 M355 200 L380 200"/>' +
       '<path d="M85 85 L100 100 M300 300 L315 315 M85 315 L100 300 M300 100 L315 85"/>' +
       "</g>" +
-      '<g class="ring-rotate-rev" stroke="rgba(255,155,66,.45)" stroke-width="1" stroke-dasharray="2 10">' +
+      '<g class="ring-rotate-rev" stroke="var(--accent-on-dark)" opacity=".45" stroke-width="1" stroke-dasharray="2 10">' +
       '<circle cx="200" cy="200" r="160"/>' +
       "</g>" +
       '<g class="horizon-line">' +
-      '<line x1="80" y1="200" x2="320" y2="200" stroke="rgba(255,155,66,.65)" stroke-width="1.5"/>' +
-      '<circle cx="200" cy="200" r="5" fill="none" stroke="#FF9B42" stroke-width="1.5"/>' +
-      '<circle cx="200" cy="200" r="2" fill="#FF9B42"/>' +
+      '<line x1="80" y1="200" x2="320" y2="200" stroke="var(--accent-on-dark)" opacity=".65" stroke-width="1.5"/>' +
+      '<circle cx="200" cy="200" r="5" fill="none" stroke="var(--accent-on-dark)" stroke-width="1.5"/>' +
+      '<circle cx="200" cy="200" r="2" fill="var(--accent-on-dark)"/>' +
       "</g></svg>";
     hero.appendChild(wrap);
   }
