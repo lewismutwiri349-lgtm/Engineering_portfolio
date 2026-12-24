@@ -61,6 +61,7 @@
     "openfoam": { name: "OpenFOAM", icon: "flow", desc: "Tested CFD simulations for fluid flow, heat transfer and solver setup." },
     "openmodelica": { name: "OpenModelica", icon: "layers", desc: "Tested system modelling and simulation of dynamic physical systems." },
     "abaqus": { name: "Abaqus", icon: "mesh", desc: "Finite element analysis software for structural and multiphysics simulation." },
+    "freecad": { name: "FreeCAD", icon: "cube", desc: "Open-source parametric CAD for mechanical modelling and design." },
     "machine-learning": { name: "Machine Learning", icon: "chart", desc: "Still learning: applying data-driven methods to mechanical engineering problems." },
     "cpp": { name: "C++", icon: "code", desc: "Systems and embedded programming in C++." },
     "research-development": { name: "Research & Development", icon: "bulb", desc: "Early-stage concept development, prototyping and applied engineering research." },
@@ -69,7 +70,7 @@
   const EXPERTISE_GROUPS = [
     { title: "Simulation & Modelling", skills: ["multiphysics-simulation", "physics-based-modelling", "finite-element-analysis", "cfd", "numerical-analysis", "thermodynamics"] },
     { title: "Controls & Dynamics", skills: ["control-engineering", "dynamic-systems", "digital-twins", "embedded-systems"] },
-    { title: "Tools & Research", skills: ["openfoam", "openmodelica", "abaqus", "matlab", "cpp", "machine-learning", "research-development"] },
+    { title: "Tools & Research", skills: ["openfoam", "openmodelica", "abaqus", "freecad", "matlab", "cpp", "machine-learning", "research-development"] },
   ];
 
   /* ---------------------------------------------------------
@@ -1186,7 +1187,7 @@
       '</div></section>' +
       '<section class="section"><div class="container">' +
       '<p class="eyebrow">Software &amp; methods</p><h2 class="section-title">Technical Stack</h2>' +
-      '<div class="tech-grid"><span>OpenFOAM</span><span>OpenModelica</span><span>Abaqus</span><span>Python</span><span>SolidWorks</span><span>C/C++</span><span>Arduino</span><span>ESP32</span><span>GD&amp;T</span><span>DFMA</span></div>' +
+      '<div class="tech-grid"><span>OpenFOAM</span><span>OpenModelica</span><span>Abaqus</span><span>FreeCAD</span><span>Python</span><span>SolidWorks</span><span>C/C++</span><span>Arduino</span><span>ESP32</span><span>GD&amp;T</span><span>DFMA</span></div>' +
       '<p style="margin-top:1rem;">Beginner / learning: ANSYS Mechanical, ANSYS Fluent, MATLAB, Simulink, COMSOL Multiphysics and Machine Learning.</p>' +
       '</div></section>'
     );
