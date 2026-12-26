@@ -1,0 +1,71 @@
+{
+  "id": "cfd-based-availability-exergy-analysis-of-a-steady-flow-mixing-tee",
+  "title": "CFD-Based Availability (Exergy) Analysis of a Steady-Flow Mixing Tee.",
+  "category": "cfd",
+  "subcategory": "Thermodynamic Analysis",
+  "applicationDomain": "mechanical-machine-design",
+  "status": "Completed",
+  "date": "2026-12-26",
+  "featured": false,
+  "published": true,
+  "thumbnail": "assets/projects/cfd/cfd-based-availability-exergy-analysis-of-a-steady-flow-mixing-tee/openfoam_render.webp",
+  "summary": "A two-dimensional OpenFOAM mixing-tee simulation investigating temperature and velocity distributions, energy transfer, entropy generation and availability (exergy) analysis. Python and ParaView were used for computational post-processing and visualisation.",
+  "tags": [
+    "CFD",
+    "Thermodynamics",
+    "Exergy Analysis",
+    "Availability Analysis",
+    "Entropy Generation",
+    "Fluid Mixing",
+    "Heat Transfer",
+    "Scientific Computing",
+    "Numerical Simulation"
+  ],
+  "software": [
+    "OpenFOAM",
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "ParaView"
+  ],
+  "process": [
+    "Geometry development",
+    "CFD setup",
+    "Mesh generation",
+    "Flow simulation",
+    "Field extraction",
+    "Python post-processing",
+    "ParaView visualisation",
+    "Thermodynamic analysis"
+  ],
+  "problem": "Mixing of fluid streams at different temperatures involves heat and mass transport, momentum exchange and irreversible thermodynamic processes.\n\nThis project investigates a two-dimensional mixing tee in which two streams at different temperatures interact. The simulation provides a computational framework for examining the resulting flow and temperature distributions and connecting these fields to the thermodynamic concept of availability (exergy).\n\nThe main focus is understanding how fluid mixing influences energy transfer, entropy generation and the potential destruction of useful work.",
+  "objective": "1. Develop a two-dimensional mixing-tee CFD model using OpenFOAM.\n2. Investigate temperature and velocity distributions during the mixing process.\n3. Extract cell-level simulation variables for computational post-processing.\n4. Use Python to investigate relationships between flow variables.\n5. Visualise energy transfer, entropy generation and the dead-state reference in the context of exergy analysis.\n6. Connect CFD results with steady-flow thermodynamic principles.",
+  "mathModel": "The simulation is based on the conservation principles governing fluid flow and heat transfer.\nThe principal governing equations include:\nMass conservation\n∂ρ/∂t + ∇∙(ρU) = 0\nMomentum conservation\n∂(ρU)/∂t + ∇∙(ρUU) = −∇p + ∇∙τ + ρg\nEnergy conservation\nThe energy equation accounts for convection, thermal transport, and energy changes within the fluid.\nExergy analysis\nPhysical flow exergy relative to the dead state can be expressed as:\ne_x = (h − h_0) − T_0(s − s_0) + V^2/2 + gz\nExergy destruction is related to entropy generation through:\n\"Exergy destruction\" = T_0 Ṡ_gen\nwhere T_0 represents the reference environmental temperature and Ṡ_gen is the entropy generation rate.\nThe dead state provides the reference condition at which the physical exergy of the system is zero.\nThe thermodynamic equations are used to interpret the CFD fields. Actual boundary conditions, reference-state properties, and turbulence closure are defined by the OpenFOAM case configuration.",
+  "simulation": "The computational model was developed in OpenFOAM using a two-dimensional mixing-tee geometry.\n\nThe simulation was used to investigate fluid interaction and temperature distribution within the mixing region.\n\nCell-level fields extracted for post-processing included:\n\n- Temperature (T)\n- Velocity (U)\n- Turbulent thermal diffusivity (alphat)\n- Turbulent kinetic energy (k)\n- Turbulent kinematic viscosity (nut)\n- Specific dissipation rate (omega)\n- Pressure (p)\n- Density (rho)\n\nPython was used to process the extracted numerical data and investigate relationships between selected variables.\n\nParaView was used to visualise the spatial distribution of temperature, velocity and other simulation quantities.\n\nA simulation snapshot at 0.08 seconds was selected for detailed examination.",
+  "controlSystem": "",
+  "results": "At the 0.08-second simulation snapshot, the extracted fields indicated:\n\n| Parameter | Observed range |\n|---|---:|\n| Temperature | 289–350 K |\n| Velocity magnitude | 0.15–14 m/s |\n\nThe extracted cell-level data was also used to investigate the relationship between temperature and velocity magnitude.\n\nThe resulting data did not exhibit a simple linear relationship, indicating that local flow conditions and spatial position within the mixing tee influence the observed temperature and velocity distributions.\n\nAdditional visualisation work examined energy transfer, entropy generation and the dead-state reference for availability analysis.",
+  "analysis": "The temperature and velocity distributions demonstrate the coupled nature of momentum and thermal transport in a mixing system.\n\nThe variation in velocity magnitude across the computational domain reflects differences in local flow conditions. Similarly, temperature distribution reflects the interaction and thermal mixing of the incoming streams.\n\nThe absence of a simple linear temperature–velocity relationship highlights why spatially resolved CFD data is valuable when investigating thermodynamic systems.\n\nFrom an exergy perspective, irreversible processes associated with mixing and thermal transport contribute to entropy generation and consequently exergy destruction.\n\nThe dead state provides the reference against which the remaining capacity of the fluid to perform useful work can be evaluated.",
+  "conclusion": "This project demonstrated how computational fluid dynamics can support thermodynamic analysis beyond conventional flow visualisation.\n\nKey learning outcomes included:\n\n- Developing a two-dimensional mixing-tee simulation in OpenFOAM.\n- Extracting and processing multiple CFD field variables.\n- Using Python for scientific data analysis.\n- Using ParaView for spatial visualisation.\n- Investigating temperature–velocity relationships.\n- Connecting fluid mixing, entropy generation and availability analysis.\n\nThe project strengthened my understanding of the relationship between thermodynamics, computational fluid mechanics and scientific programming.",
+  "requirements": "Two-dimensional mixing-tee geometry; two inlet streams at different temperatures; fluid properties and boundary conditions defined by the OpenFOAM case; cell-level field extraction; computational post-processing using Python and ParaView.",
+  "approach": "Developed a two-dimensional mixing-tee model in OpenFOAM, extracted relevant flow and thermal variables, processed the resulting datasets using Python and visualised spatial distributions using ParaView. Applied thermodynamic concepts of energy transfer, entropy generation and availability to interpret the simulation results.",
+  "gallery": [
+    "assets/projects/cfd/cfd-based-availability-exergy-analysis-of-a-steady-flow-mixing-tee/openfoam_render.webp"
+  ],
+  "galleryCaptions": {
+    "assets/projects/cfd/cfd-based-availability-exergy-analysis-of-a-steady-flow-mixing-tee/openfoam_render.webp": "OpenFoam Render"
+  },
+  "videos": [],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://lnkd.in/p/d2DKi4KQ"
+    }
+  ],
+  "downloads": [],
+  "skills": [
+    "multiphysics-simulation",
+    "cfd",
+    "numerical-methods-python-scientific-computing"
+  ]
+}
