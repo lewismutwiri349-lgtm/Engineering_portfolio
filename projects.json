@@ -1646,7 +1646,7 @@
     "applicationDomain": "mechanical-machine-design",
     "status": "Completed",
     "date": "2026-11-20",
-    "featured": false,
+    "featured": true,
     "published": true,
     "thumbnail": "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/armature-current-versus-load-torque.webp",
     "summary": "Experimental investigation of DC motor performance, examining the effects of mechanical load torque, armature voltage and armature resistance on rotational speed, current and electromagnetic torque using experimental measurements and Python-based data analysis.",
