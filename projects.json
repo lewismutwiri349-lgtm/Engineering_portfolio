@@ -48,7 +48,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "helical-gear",
@@ -103,7 +109,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "valve-body",
@@ -146,7 +158,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "sheet-metal-electronic-enclosure",
@@ -188,7 +206,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "solidworks-parametric-automation",
@@ -234,7 +258,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "neo6m-rocket-recovery",
@@ -282,7 +312,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "aerospace"
+    "applicationDomain": "aerospace",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "structural-analysis-dashboard",
@@ -328,7 +364,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "hobbies"
+    "applicationDomain": "hobbies",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "pedal-locking-lever",
@@ -373,7 +415,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "cpu-cooling-fan-design",
@@ -416,7 +464,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "hobbies"
+    "applicationDomain": "hobbies",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "product-design-and-development-course-certification",
@@ -439,7 +493,7 @@
         "url": "assets/certificates/product-design-and-development-course-certification.pdf"
       }
     ],
-    "category": "dfma",
+    "category": "cfd",
     "subcategory": "",
     "featured": true,
     "summary": "",
@@ -456,7 +510,13 @@
     "simulation": "",
     "results": "",
     "conclusion": "",
-    "applicationDomain": "marine"
+    "applicationDomain": "marine",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "esp32-iot-automation",
@@ -503,7 +563,13 @@
     "results": "",
     "conclusion": "",
     "date": "",
-    "applicationDomain": "hobbies"
+    "applicationDomain": "hobbies",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "ansys-fluent-fluid-flow",
@@ -564,7 +630,13 @@
     "simulation": "",
     "results": "",
     "conclusion": "",
-    "applicationDomain": "aerospace"
+    "applicationDomain": "aerospace",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "vacuum-mobile-cleaner",
@@ -604,7 +676,13 @@
     "simulation": "",
     "results": "",
     "conclusion": "",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "Smart Cooker",
@@ -645,7 +723,13 @@
       "mechanical-design",
       "research-development"
     ],
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "Gate valve modelling",
@@ -698,7 +782,13 @@
       "research-development"
     ],
     "asset-upload": "C:\\fakepath\\asse4.JPG",
-    "applicationDomain": "old-projects"
+    "applicationDomain": "old-projects",
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "SolidWorks Automation#1",
@@ -730,7 +820,13 @@
     "gallery": [],
     "links": [],
     "downloads": [],
-    "skills": []
+    "skills": [],
+    "published": true,
+    "objective": "",
+    "mathModel": "",
+    "controlSystem": "",
+    "galleryCaptions": {},
+    "videos": []
   },
   {
     "id": "transient-thermal-simulation-of-a-rectangular-plate",
@@ -1541,5 +1637,64 @@
       "cfd",
       "numerical-methods-python-scientific-computing"
     ]
+  },
+  {
+    "id": "experimental-investigation-of-dc-motor-characteristics-and-performance",
+    "title": "Experimental Investigation of DC Motor Characteristics and Performance",
+    "category": "electrical-engineering",
+    "subcategory": "Electrical Machines",
+    "applicationDomain": "mechanical-machine-design",
+    "status": "Completed",
+    "date": "2026-11-20",
+    "featured": false,
+    "published": true,
+    "thumbnail": "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/12.webp",
+    "summary": "Experimental investigation of DC motor performance, examining the effects of mechanical load torque, armature voltage and armature resistance on rotational speed, current and electromagnetic torque using experimental measurements and Python-based data analysis.",
+    "tags": [
+      "DC Motor",
+      "Electrical Machines",
+      "Motor Characteristics",
+      "Back EMF",
+      "Electromagnetic Torque",
+      "Armature Current",
+      "Experimental Analysis",
+      "Python"
+    ],
+    "software": [
+      "Python",
+      "Visual Studio Code",
+      "Matplotlib",
+      "NumPy",
+      "DC Motor Test Bench"
+    ],
+    "process": [],
+    "problem": "This project investigates the operating characteristics of a DC motor through experimental testing. The study examines how variations in mechanical load torque, armature voltage and armature resistance influence motor speed, armature current and electromagnetic torque.\n\nThe experiment combines electrical machine theory with practical measurements to understand the relationship between electrical input parameters and mechanical output performance.",
+    "objective": "The primary objective was to experimentally investigate the performance characteristics of a DC motor under different operating conditions.\n\nSpecific objectives included:\n\n- Investigating the relationship between load torque and rotational speed at constant supply voltage.\n- Examining the effect of armature voltage on motor speed under constant load.\n- Determining how armature resistance affects motor speed and armature current.\n- Understanding the relationships between back EMF, armature current and electromagnetic torque.\n- Using computational tools to analyse experimental data and generate characteristic curves.",
+    "mathModel": "The experimental analysis is based on the fundamental equations governing DC motor operation.\n\n1. Back electromotive force:\n\n   E_b = k_e Φω\n\n2. Armature circuit equation:\n\n   V = E_b + I_a R_a\n\n3. Armature current:\n\n   I_a = (V - E_b)/R_a\n\n4. Electromagnetic torque:\n\n   T_e = k_t ΦI_a\n\n5. Mechanical output power:\n\n   P_out = T_eω\n\nWhere:\n\n- V = Applied armature voltage (V)\n- E_b = Back electromotive force (V)\n- I_a = Armature current (A)\n- R_a = Armature resistance (Ω)\n- Φ = Magnetic flux per pole (Wb)\n- ω = Angular velocity (rad/s)\n- T_e = Electromagnetic torque (Nm)\n- k_e and k_t = Motor constants",
+    "simulation": "The investigation was conducted through experimental testing of a DC motor.\n\nThree experimental investigations were performed:\n\n1. Load torque variation: The motor was operated at a constant supply voltage while mechanical load torque was varied. The corresponding changes in motor speed and armature current were recorded.\n\n2. Armature voltage variation: The supply voltage was varied while maintaining a constant load torque to investigate its influence on rotational speed.\n\n3. Armature resistance variation: Different armature resistance values were introduced to examine their effects on current and motor speed.\n\nExperimental measurements were organised into datasets and analysed using Python. Graphs were generated to visualise the relationships between the operating parameters.",
+    "controlSystem": "",
+    "results": "The experimental investigation produced the following observations:\n\n- Load torque: Increasing torque from 0.238 Nm to 0.248 Nm resulted in a speed reduction from 4356 rpm to 4347 rpm, representing a decrease of 9 rpm.\n\n- Armature voltage: Increasing voltage from 12 V to 48 V increased motor speed from 909 rpm to 4184 rpm at a constant load torque of 0.2 Nm.\n\n- Armature resistance: Increasing resistance from 0.5 Ω to 1.5 Ω reduced motor speed from 4379 rpm to 3997 rpm and armature current from 4.29 A to 4.09 A.\n\nThese results demonstrate the influence of electrical and mechanical operating conditions on DC motor performance.",
+    "analysis": "The experimental results demonstrate the interaction between electrical and mechanical quantities in DC motor operation.\n\nWhen mechanical load torque increases, motor speed initially decreases. This reduces back EMF, increasing the voltage available across the armature resistance. Consequently, armature current increases, producing additional electromagnetic torque until a new operating equilibrium is established.\n\nIncreasing armature voltage increases the motor's operating speed. As rotational speed increases, back EMF also increases until the motor reaches a new steady-state operating condition.\n\nIncreasing armature resistance reduces armature current for a given voltage difference. This affects the electromagnetic torque and consequently the motor's operating speed.\n\nThe results illustrate the importance of electrical characteristics in determining the mechanical performance and speed regulation of DC motors.",
+    "conclusion": "The experiment demonstrated that DC motor performance is strongly influenced by armature voltage, armature resistance and mechanical loading.\n\nThe investigation established the relationship between back EMF, armature current, electromagnetic torque and rotational speed.\n\nPython-based data analysis provided a computational approach to organising experimental measurements and visualising motor characteristics.\n\nThis project strengthened practical understanding of electrical machines, experimental engineering, data analysis and the application of computational tools to engineering problems.",
+    "requirements": "",
+    "approach": "",
+    "gallery": [
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/12.webp"
+    ],
+    "galleryCaptions": {},
+    "videos": [],
+    "links": [
+      {
+        "label": "See it in LinkedIn",
+        "url": "https://lnkd.in/p/dy-5eDsz"
+      }
+    ],
+    "downloads": [
+      {
+        "label": "Click here to download the document",
+        "url": "https://we.tl/t-nq0Yh2sU0H4POFyv"
+      }
+    ],
+    "skills": []
   }
 ]
