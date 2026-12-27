@@ -1648,7 +1648,7 @@
     "date": "2026-11-20",
     "featured": false,
     "published": true,
-    "thumbnail": "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/12.webp",
+    "thumbnail": "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/armature-current-versus-load-torque.webp",
     "summary": "Experimental investigation of DC motor performance, examining the effects of mechanical load torque, armature voltage and armature resistance on rotational speed, current and electromagnetic torque using experimental measurements and Python-based data analysis.",
     "tags": [
       "DC Motor",
@@ -1679,22 +1679,31 @@
     "requirements": "",
     "approach": "",
     "gallery": [
-      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/12.webp"
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/armature-current-versus-load-torque.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/armature-voltage.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/effect-of-armature-voltage.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/effect-of-load-torque.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/effect-of-reistance-on-speed-and-torque.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/figure_1draft_loadtorque_speed.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/graph-of-armature-current-current-against-load-torque-at-constant-voltage.webp",
+      "assets/projects/electrical-engineering/experimental-investigation-of-dc-motor-characteristics-and-performance/speed-rpm-versus-armature-voltage-v-at-constant-load.webp"
     ],
     "galleryCaptions": {},
     "videos": [],
     "links": [
       {
-        "label": "See it in LinkedIn",
+        "label": "LinkedIn",
         "url": "https://lnkd.in/p/dy-5eDsz"
       }
     ],
     "downloads": [
       {
-        "label": "Click here to download the document",
+        "label": "Click here to download",
         "url": "https://we.tl/t-nq0Yh2sU0H4POFyv"
       }
     ],
-    "skills": []
+    "skills": [
+      "electrical-machines-experimental-data-analysis-python-scientific-computing"
+    ]
   }
 ]
